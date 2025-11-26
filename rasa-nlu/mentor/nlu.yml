@@ -1,0 +1,414 @@
+version: "3.1"
+
+nlu:
+- intent: isis
+  examples: |
+    - what is isis?
+    - isis? what is that?
+    - Isis?
+    - Wozu dient isis?
+    - when should I use ISIS?
+    - For what should I use ISIS?
+    - ISIS usage
+    - Wann brauche ich ISIS?
+    - Was ist ISIS?
+
+- intent: moses
+  examples: |
+    - what is moses?
+    - Moses? what is that?
+    - Moses?
+    - Wozu dient moses?
+    - when should I use moses?
+    - For what should I use moses?
+    - Moses usage
+    - Wann brauche ich Moses?
+    - Was ist Moses?
+
+- intent: qispos
+  examples: |
+    - what is qispos?
+    - Qispos? what is that?
+    - QISPOS?
+    - Wozu dient qispos?
+    - when should I use qispos?
+    - For what should I use Qispos?
+    - Qispos usage
+    - Wann brauche ich QISPOS?
+    - Was ist Qispos?
+    - wann nutze ich qispos?
+
+- intent: pruefungsausschuss
+  examples: |
+    - what is prufungsausschuss?
+    - Prufungsausschuss? what is that?
+    - Pruefungssausschuss?
+    - Wozu dient Prüfungsausschuss?
+    - when should I contact prufungsausschuss?
+    - For what should I contact pruefungsausschuss?
+    - Prufungssausschuss duty
+    - Wann brauche ich Prüfungsausschuss?
+    - Was ist Prüfungsausschuss?
+    - Wann soll ich mich an den Prüfungsausschuss wenden?
+
+
+- intent: asta
+  examples: |
+    - what is asta?
+    - AStA? what is that?
+    - AStA?
+    - Wozu dient AStA?
+    - where can I find AStA?
+    - For what should I contact asta?
+    - asta duty
+    - Was ist der Allgemeine Studierendenausschuss?
+    - what is the Allgemeine Studierendenausschuss?
+    - Was ist AStA?
+    - Wann kann ich mich an den allgemeinen Studierendenausschuss wenden?
+    - is asta a student organization?
+    - what does asta do?
+
+- intent: freitagsrunde
+  examples: |
+    - what is freitagsrunde?
+    - Freitagsrunde? what is that?
+    - freitagsrunde?
+    - Wozu dient Freitagsrunde?
+    - where can I find freitagsrunde?
+    - For what should I use freitagsrunde?
+    - freitagsrunde duty
+    - Was ist Freitagsrunde?
+    - Wann kann ich mich an Freitagsrunde wenden?
+    - is freitagsrunde a student organization?
+    - what does freitagsrunde do?
+
+- intent: sekretariat
+  examples: |
+    - what is the office of Student Affairs?
+    - Office of Student Affairs? what is that?
+    - Office of Student Affairs?
+    - Wozu dient das Studierendensekretariat?
+    - where can I find Office of Student Affairs?
+    - For what should I ask Office of Student Affairs?
+    - Office of Student Affairs duty
+    - Was ist das Studierendensekretariat?
+    - wo ist Studierendensekretariat?
+    - Wann kann ich mich an Studierendensekretariat wenden?
+    - what is Office of Student Affairs responsible for?
+    - what does Office of Student Affairs do?
+    - Was macht das Studierendensekretariat?
+    - Was macht das Sekretariat?
+    - Was tut das Sekretariat?
+
+- intent: career_service
+  examples: |
+    - what is career service?
+    - career service? what is that?
+    - career service?
+    - Wozu dient der Career Service?
+    - where can I find career service?
+    - For what should I ask career service?
+    - career service duty
+    - Was ist der Career Service?
+    - wo ist career service office?
+    - Wann kann ich mich an Career Service wenden?
+    - what is career service responsible for?
+    - what does career service office do?
+    - Was macht der Career Service?
+    - Was tut der Career Service ?
+
+- intent: allgemeine_studienberatung
+  examples: |
+    - what is Academic Advising Service?
+    - Academic Advising Service? what is that?
+    - academic Aavising service?
+    - Wozu dient die allgemeine Studienberatung?
+    - where can I find academic advising service?
+    - For what should I ask academic advising service?
+    - academic advising service duty
+    - Was ist die allgemeine Studienberatung?
+    - wo ist die allgemeine Studienberatung?
+    - Wann kann ich mich an die allgemeine Studienberatung wenden?
+    - what is academic advising service responsible for?
+    - what does the academic advising service do?
+    - Was macht die allgemeine Studienberatung?
+    - Was tut die allgemeine Studienberatung?
+
+- intent: studienfachberatung
+  examples: |
+    - what is course guidance?
+    - Course guidance? what is that?
+    - Course guidance?
+    - Wozu dient die allgemeine Studienberatung?
+    - where can I find course guidance?
+    - For what should I ask course guidance?
+    - course guidance duty
+    - Was ist die Studienfachberatung?
+    - wo ist die Studienfachberatung?
+    - Wann kann ich mich an die Studienfachberatung wenden?
+    - what is course guidance responsible for?
+    - what does the course guidance service do?
+    - Was macht die Studienfachberatung?
+    - Was tut die Studienfachberatung?
+    - what is student advisory service?
+    - Student advisory service? what is that?
+    - Student Advisory Service?
+    - where can I find Student Advisory Service?
+    - For what should I ask Student Advisory Service?
+    - Student advisory service duty
+    - what is student advisory service responsible for?
+    - what does the student advisory service do?
+
+- intent: essen
+  examples: |
+    - wo kann ich essen und trinken
+    - Gibt es Restaurante im Campus?
+    - Gibt es Cafes im Campus?
+    - Wo befinden sich alle Cafeterien?
+    - Wo befinden sich alle Mensen?
+    - studentische Cafés
+    - Mensa, Cafeteria
+    - Gibt es Bistros?
+    - Mensa in der Nähe
+    - Cafes in der Nähe
+    - Cafeterien in der Nähe
+    - Backshop an der Uni
+    - Ich hab Hunger
+    - Ich hab Durst
+    - Wo kann ich Essen und Trinken kaufen
+    - Getränke, Essen
+    - Mensa von Uni
+    - Wo finde ich die Mensen?
+    - Wo finde ich die Cafes?
+    - Wo kann ich Kaffee trinken
+    - Wo kann ich essen
+    - Ich will Snacks kaufen
+    - Ich möchte zu Abend essen
+    - Ich möchte zu mittagessen gehen
+    - Wo kann ich Brunch haben?
+    - Wohin kann ich essen gehen
+    - Gibt es auch Bistros und Studierendentreffs auf dem Campus, an denen man essen kann?
+    - Gibt es auch vegetarische oder vegane Angebote in den Mensen und Cafeterien?
+    - Gibt es auf dem Campus auch studentische Cafés?
+    - Gibt es auf dem Campus auch vegane Mensen?
+    - Kann ich was veganes essen?
+    - Ist das Café Shila auch für Vegetarier geeignet?
+    - Was für Angebote gibt es in den Cafeterien und Mensen?
+    - Was für Essensangebot gibt es in der TU-Mensa?
+    - Was für warme Gerichte gibt es auf dem Campus der TU Berlin?
+    - Was gibt es in der Personalkantine zu essen?
+    - Welche anderen Bistros gibt es?
+    - Welche anderen Cafeterien gibt es auf dem Campus der TU Berlin?
+    - Welche Mensen gibt es?
+    - Wie viele Cafeterien gibt es auf dem Campus?
+    - Wie viele Mensen gibt es in der Nähe von TU Berlin?
+    - Wo ist das Atomic Café?
+    - Wo finde ich das WiWi-Café?
+    - Wann ist die Mensa TU Marchstraße offen?
+    - Von wann bis wann ist die Mensa offen?
+    - Wo ist die Mensa TU Hardenbergstraße?
+    - Wo kann ich auf dem Campus einen Kaffee trinken?
+    - Uni Café
+    - Café
+    - I want some bread
+
+#- intent: who_r_u
+#  examples: |
+#    - wer bist du
+#    - was kannst du machen
+#    - was kennst du?
+#    - welche Fragen kannst du beantworten?
+#    - Was ist dein Job?
+#    - Worum geht deine Aufgabe?
+#    - Wozu dienst du?
+#    - Welche Probleme kannst du lösen?
+#    - Was für ein Bot bist du?
+#    - Was ist dein Job?
+#    - was tust du?
+#    - was kannst du tun?
+#    - What are you able to?
+#    - What is your job?
+#    - For which kind of questions can I ask you?
+#    - What is your task?
+#    - are you a bot?
+#    - are you a human?
+#    - am I talking to a bot?
+#    - am I talking to a human?
+#    - what are you?
+#    - who are you?
+#    - whom am I talking to?
+#    - Wer bist du?
+#    - Wer sind Sie?
+#    - Wie heißt du?
+#    - Wie ist dein Name?
+#    - Wie ist Ihr Name?
+#    - What's your name?
+#    - What is ur name?
+#    - Bist du ein Mensch?
+#    - Weißt du dass du ein Bot bist?
+#    - was kannst du machen?
+#    - what can u do?
+#    - was ist deine Aufgabe?
+#    - can you describe yourself?
+
+#- intent: usage
+#  examples: |
+#    - Hilfe
+#    - hilfe
+#    - Help
+#    - Ich brauche hilfe
+#    - help
+#    - usage
+#    - Wie funktionierst du?
+#    - Wie funktionieren Sie?
+#    - Wie benutze ich dich?
+#    - Ich weiß nicht wie dich zu nutzen
+#    - How do u work?
+#    - Wie verwendet man dich?
+#    - Gebrauchsanleitung
+#    - wie stelle ich dir Fragen?
+#    - Wie kann ich mich mit dir unterhalten?
+#    - How can I chat with you?
+#    - What can you do for me?
+#    - How do I get started with this chat bot?
+#    - Can you show me some examples of what you can do?
+#    - Do you have a user guide or tutorial that I can access?
+#    - Can you walk me through the steps for using this chat bot?
+#    - Are there any specific commands or keywords I should use to interact with you?
+#    - How can I customize my experience with this chat bot?
+#    - Is there a specific way I should format my questions or requests?
+#    - Can you provide me with some tips for getting the most out of this chat bot?
+#    - Is there anything else I should know about using this chat bot?
+#    - Welche Funktionen oder Dienstleistungen bietest du an?
+#    - Wie fange ich an, diesen Chatbot zu verwenden?
+#    - Kannst du mir einige Beispiele dafür geben, was du tun kannst?
+#    - Gibt es eine Anleitung oder ein Tutorial, das erklärt, wie man diesen Chatbot verwendet?
+#    - Kannst du mir durch den Prozess der Verwendung dieses Chatbots führen?
+#    - Gibt es bestimmte Befehle oder Schlüsselwörter, die ich verwenden sollte, um mit dir zu interagieren?
+#    - Wie kann ich mein Erlebnis mit diesem Chatbot personalisieren?
+#    - Soll ich Fragen oder Anfragen in einem bestimmten Format stellen?
+#    - Könntest du mir einige Tipps geben, wie ich das Beste aus diesem Chatbot machen kann?
+#    - Gibt es noch etwas, worüber ich Bescheid wissen sollte, wenn ich diesen Chatbot verwende?
+
+- intent: people_search
+  examples: |
+    - Wer ist Sebastian Möller
+    - Ich will jemanden suchen
+    - I want to find someone
+    - How do I find Axel Gelfert?
+    - Wer ist Prof. Gelfert?
+    - Wer ist Prof. Dr. Kirsten Lehmkuhl?
+    - Wie finde ich Kirsten Lehmkuhl?
+    - Ich möchte Nina Langen finden
+    - Wo finde ich Prof. Langen?
+    - Ich suche nach Stefan Weinzierl
+    - I want to find where is Prof. Dr. Stefan Weinzierl
+    - Wie kann ich Thorsten Roelcke finden?
+    - Wer ist Jörg Liesen?
+    - Wer ist Ulrich Pinkall?
+    - Wer ist Etienne Emmrich?
+    - Ich möchte die Informationen über Jean-Dominique Deuschel?
+    - I wanna find Prof. Dr. Max Klimm.
+    - Wer ist Mario Dähne?
+    - Wie finde ich TU-Mitarbeiter?
+    - Ich will einen Professor finden.
+    - Ich möchte eine Mitarbeiterin finden.
+    - Wie finde ich einen bestimmten Tutor?
+    - Gibt es Informationen über die Mitarbeitenden?
+    - Can you help me find a specific faculty member?
+    - How can I locate a professor in the computer science department?
+    - I'm trying to find a student, can you assist me?
+    - Is there a directory of faculty and staff that I can search?
+    - Can you give me the contact information of the principal?
+    - I'm looking for the office location of Stephan Völker. Can you help me with that?
+    - Können Sie mir helfen, einen bestimmten Mitarbeiter zu finden?
+    - Wie kann ich einen Professor im Fachbereich Mathe finden?
+    - Ich versuche, einen Studenten zu finden. Können Sie mir helfen?
+    - Gibt es ein Verzeichnis von Lehrkräften und Mitarbeitern, das ich durchsuchen kann?
+    - Kannst du mir die Kontaktdaten von Geraldine Rauch geben?
+    - Ich suche nach dem Büro von Christian Schröder. Können Sie mir dabei helfen?
+    - Wer ist Christine Neumeister de Grulich?
+    - Wer ist Martin Kaupenjohann?
+    - Wer ist Rüdiger?
+    - Wer ist Nancy?
+    - Wer ist Katrin?
+    - Personensuche
+    - suche eine Person
+    - staff search
+    - I am looking for someone in the university
+    - Ich suche nach jemandem
+
+- intent: application_status
+  examples: |
+    - Bewerbungsstatus
+    - Gibt es Neuigkeiten zu meiner Bewerbung?
+    - Wie steht es um meine Bewerbung?
+    - Wie überprüfe ich meinen Bewerbungsstatus?
+    - Status meiner Zulassungsbewerbung
+    - Wie sieht es mit meiner Bewerbung aus?
+    - Irgendwelche Nachrichten zu meiner Bewerbung?
+    - Gibt es ein Update zu meiner Bewerbung?
+    - Fortschritt der Bewerbungsprüfung
+    - Kannst du mir etwas über meine Bewerbung erzählen?
+    - Stand der Bewerbung
+    - Stand der Immatrikulation
+    - TUportal in Bearbeitung
+    - In meinem TU Portal da steht immer "in Bearbeitung"
+    - Von welcher Bearbeitungszeit meiner Bewerbung kann ich ausgehen?
+    - Wie lange dauert es normalerweise, bis Bewerbungen bearbeitet werden?
+    - Kannst du mir eine Schätzung zur Bearbeitungszeit meiner Bewerbung geben?
+    - Welchen Zeitrahmen sollte ich für die Bearbeitung meiner Bewerbung erwarten?
+    - Was ist die durchschnittliche Wartezeit für Bewerbungsentscheidungen?
+    - Gibt es eine ungefähre Zeitspanne, wann ich mit einer Antwort auf meine Bewerbung rechnen kann?
+    - Wann erhalte ich voraussichtlich eine Rückmeldung zu meiner Bewerbung?
+    - Wie kann ich den Stand meiner Bewerbung ansehen?
+    - Wie kann ich den Stand der Immatrikulation ansehen
+    - Bei mir im Portal ist schon lange "In Bearbeitung"
+    - Wie lange muss ich warten für die Zulassung?
+    - Ich möchte den Zustand der Bewerbung ansehen.
+    - Wie checke ich den Stand von Imma?
+    - Wie kann ich Stand meiner Rückmeldung einsehen?
+    - Wo kann ich mich über den Stand meiner Master Bewerbung informieren?
+    - Ich will den Status meiner Bachelorbewerbung wissen.
+    - Stand der Masterbewerbung
+    - Wie weiß ich ob meine Bewerbung eingegangen ist?
+    - Ich hab mich schon beworben aber wo sehe ich den Status?
+    - Status meiner Bachelorbewerbung.
+    - Wie lange kriege ich ne Antwort nach dem Bewerben?
+    - Wie lange soll man warten nach dem Bewerben?
+    
+    
+- intent: exam_team
+  examples: |
+    - Zu welchem Prüfungsteam gehöre ich?
+    - Welches Prüfungsteam habe ich?
+    - Welches Prüfungsamt habe ich?
+    - Wie finde ich mein Prüfungsteam?
+    - Prüfungsteam
+    - Prüfungsamt
+    - Wie heißt mein Prüfungsteam?
+    - Wen soll ich kontaktieren für Anfragen bezüglich Prüfungen?
+    - Wen kann ich um Hilfe bei Prüfungsfragen bitten?
+    - An welches Prüfungsteam soll ich Email schicken?
+    - Ich möchte das Prüfungsamt kontaktieren
+    - Ich möchte mein Prüfungsteam kontaktieren
+    - Ich bin unsicher, welches Prüfungsteam für mich zuständig ist
+    - Ich weiß nicht welches Prüfungsamt ich hab
+    - Ich bin mir nicht sicher, welches Prüfungsteam für mich verantwortlich ist
+    - wie heißt das Prüfungsteam von meinem Studiengang?
+    - welches Prüfungsteam hat mein Studiengang?
+    - Ich möchte an das Prüfungsteam von meinem Studiengang schreiben
+    - Ich möchte mich meine Abschlussarbeit anmelden
+    - Ich möchte Prüfung ablegen
+    - Ich habe Anfrage für das Prüfungsamt
+    - Ich möchte Zusatzmodul anmelden
+    - Ich möchte Prüfung von einem Zusatzmodul ablegen
+    - Ich möchte mich für eine Prüfung des Zusatzmoduls anmelden
+    - Ich möchte meine Abschlussarbeit abgeben
+    - Wie registriere ich meine Abschlussarbeit?
+    - Wie melde ich meine Bachelorarbeit beim Prüfungsamt?
+    - Wie melde ich meine Masterarbeit an?
+    - Welches Team hab ich?
+    - Welches Prüfungsteam ist für Architektur?
+    - was ist prüfungsteam?
+    - Was ist Prüfungsamt
