@@ -1,0 +1,11 @@
+{
+  "inputs": {
+    "generation/MTS": "data/MTS",
+    "generation/sekretariat": "data/az"
+  },
+  "local_nlu": [
+    "az",
+    "sekretariat",
+    "mts"
+  ]
+}
